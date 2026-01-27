@@ -1,0 +1,490 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Default module",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [
+    {
+      "name": "POCs"
+    }
+  ],
+  "paths": {
+    "/api/address/search/city": {
+      "get": {
+        "summary": "get by city",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "POCs"
+        ],
+        "parameters": [
+          {
+            "name": "value",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": [
+              "Riyadh"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "country": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "city",
+                      "district",
+                      "country"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/address/search/district": {
+      "get": {
+        "summary": "get by district",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "POCs"
+        ],
+        "parameters": [
+          {
+            "name": "value",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": [
+              "Olaya"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "country": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "city",
+                      "district",
+                      "country"
+                    ]
+                  }
+                }
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/address/QmKn4JsBXVD7qfKAywe3": {
+      "get": {
+        "summary": "get by ID",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "POCs"
+        ],
+        "parameters": [
+          {
+            "name": "value",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": [
+              "Riyadh"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "country": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "city",
+                      "district",
+                      "country"
+                    ]
+                  }
+                }
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/address": {
+      "post": {
+        "summary": "Save single ",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "POCs"
+        ],
+        "parameters": [
+          {
+            "name": "value",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": [
+              "Riyadh"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "zipCode": "11223",
+                "city": "Dammam",
+                "country": "KSA",
+                "street": "King Fahd Road"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "country": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "city",
+                      "district",
+                      "country"
+                    ]
+                  }
+                }
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/address/bulk": {
+      "post": {
+        "summary": "save BULK  with Template",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "POCs"
+        ],
+        "parameters": [
+          {
+            "name": "value",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": [
+              "Riyadh"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": [
+                {
+                  "zipCode": "115644",
+                  "city": "Hafar",
+                  "country": "KSA",
+                  "street": "Olaya Street"
+                },
+                {
+                  "zipCode": "214452",
+                  "city": "Hafar Al Batin",
+                  "country": "KSA",
+                  "street": "Tahlia Street"
+                }
+              ]
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "country": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "city",
+                      "district",
+                      "country"
+                    ]
+                  }
+                }
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/address/all": {
+      "get": {
+        "summary": "get All",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "POCs"
+        ],
+        "parameters": [
+          {
+            "name": "value",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": [
+              "Riyadh"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "country": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "city",
+                      "district",
+                      "country"
+                    ]
+                  }
+                }
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {
+      "Record not found": {
+        "description": "",
+        "content": {
+          "application/json": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "integer"
+                },
+                "message": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "code",
+                "message"
+              ]
+            }
+          }
+        }
+      },
+      "Invalid input": {
+        "description": "",
+        "content": {
+          "application/json": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "integer"
+                },
+                "message": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "code",
+                "message"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
